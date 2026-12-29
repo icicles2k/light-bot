@@ -1,0 +1,10 @@
+{
+  "name": "football-utilities",
+  "version": "3.0.0",
+  "description": "Official moderation bot for Football Server.",
+  "type": "module",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": { "start": "node src/index.ts", "check": "tsc" },
+  "dependencies": { "discord.js": "^14.29.0", "ioredis": "^6.2.0", "mongodb": "^7.0.0" },
+  "devDependencies": { "@types/node": "^24.19.5", "typescript": "^7.1.2" }
+}
