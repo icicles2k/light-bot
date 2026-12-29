@@ -1,0 +1,3 @@
+import { line } from '../../templates/fun.ts';
+
+export default line('{a} sends Tomas vibes to {t} 😎');

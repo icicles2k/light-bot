@@ -1,0 +1,3 @@
+import { line } from '../../templates/fun.ts';
+
+export default line('All hail Prince {t} 👑');
